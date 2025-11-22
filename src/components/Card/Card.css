@@ -1,0 +1,289 @@
+.card {
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius-large);
+  padding: var(--spacing-2xl);
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-normal);
+}
+
+.card--hover:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.card--clickable {
+  cursor: pointer;
+}
+
+/* Listing Card */
+
+.listing-card {
+  background-color: var(--color-white);
+}
+
+.listing-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.listing-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+}
+
+.listing-card__info {
+  flex: 1;
+}
+
+.listing-card__name {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-primary);
+}
+
+.listing-card__location,
+.listing-card__status {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.listing-card__delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: var(--spacing-xs);
+  opacity: 0.6;
+  transition: opacity var(--transition-normal);
+}
+
+.listing-card__delete:hover {
+  opacity: 1;
+}
+
+.listing-card__badges {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-medium);
+}
+
+.badge--leases {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.badge--proposals {
+  background-color: #FED7AA;
+  color: #92400E;
+}
+
+.listing-card__actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* Claim Listing Card */
+
+.claim-listing-card {
+  background-color: var(--color-light-gray);
+}
+
+.claim-listing-card__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.claim-listing-card__info {
+  flex: 1;
+}
+
+.claim-listing-card__name {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-sm);
+}
+
+.claim-listing-card__status,
+.claim-listing-card__location {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.claim-listing-card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.claim-listing-card__delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: var(--spacing-xs);
+  opacity: 0.6;
+  transition: opacity var(--transition-normal);
+}
+
+.claim-listing-card__delete:hover {
+  opacity: 1;
+}
+
+/* House Manual Card */
+
+.house-manual-card {
+  background-color: var(--color-white);
+}
+
+.house-manual-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.house-manual-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+}
+
+.house-manual-card__info {
+  flex: 1;
+}
+
+.house-manual-card__title {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-sm);
+}
+
+.house-manual-card__audience,
+.house-manual-card__date {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.house-manual-card__delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: var(--spacing-xs);
+  opacity: 0.6;
+  transition: opacity var(--transition-normal);
+}
+
+.house-manual-card__delete:hover {
+  opacity: 1;
+}
+
+.house-manual-card__actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* Virtual Meeting Card */
+
+.virtual-meeting-card {
+  background-color: var(--color-off-white);
+}
+
+.virtual-meeting-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.virtual-meeting-card__guest {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.virtual-meeting-card__listing {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+}
+
+.virtual-meeting-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.virtual-meeting-card__status {
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+}
+
+.virtual-meeting-card__status::before {
+  content: '✓ ';
+  color: var(--toast-success-text);
+}
+
+.virtual-meeting-card__date {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+}
+
+.virtual-meeting-card__notifications {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.virtual-meeting-notification {
+  background-color: #E5E5E5;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-small);
+  font-size: var(--font-size-small);
+  color: var(--color-text-primary);
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .card {
+    padding: var(--spacing-lg);
+  }
+
+  .listing-card__actions,
+  .house-manual-card__actions {
+    flex-direction: column;
+  }
+
+  .listing-card__actions .btn,
+  .house-manual-card__actions .btn {
+    width: 100%;
+  }
+
+  .claim-listing-card__content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .claim-listing-card__actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

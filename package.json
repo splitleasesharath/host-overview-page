@@ -1,0 +1,35 @@
+{
+  "name": "host-overview-page",
+  "version": "1.0.0",
+  "description": "Split Lease Host Overview Dashboard - Central hub for property hosts",
+  "type": "module",
+  "main": "src/index.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/splitleasesharath/host-overview-page.git"
+  },
+  "keywords": ["split-lease", "host-dashboard", "property-management"],
+  "author": "Split Lease Team",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/splitleasesharath/host-overview-page/issues"
+  },
+  "homepage": "https://github.com/splitleasesharath/host-overview-page#readme",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
